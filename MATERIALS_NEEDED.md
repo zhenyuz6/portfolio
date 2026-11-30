@@ -1,19 +1,25 @@
-# 后续可补充的材料
+# Optional Portfolio Documentation
 
-ECE445 的 PCB 实物、PCB 版图和电脑端界面截图已经加入。本版已删除旧的单通道示意图和 CMOS MUX 电压验证图。
+The portfolio includes photographs of the assembled ECE445 PCB, its physical layout, and the PC acquisition interface. The earlier single-channel illustration and CMOS MUX voltage-validation chart have been removed.
 
-## LLM（可选）
+## Language models
 
-已经加入 FCFS 首 token 延迟/吞吐量图，以及从 train_log.jsonl 的 400 步 GRPO 训练记录绘制的 reward / KL 原始曲线和滑动平均。
+The current materials include:
 
-如以后还想扩展，可再补预训练阶段的训练/验证交叉熵 loss 曲线：横轴为训练 step 或已处理 token，纵轴为 loss，并标明模型、训练阶段和两条曲线的图例。原始 PNG/PDF 图、TensorBoard/W&B 导出图，或者 JSONL/CSV 日志都可以。
+- FCFS inference measurements comparing time to first token with output throughput.
+- Reward and KL traces from 400 complete GRPO training records in `train_log.jsonl`, showing both the original step-by-step values and a trailing average.
 
-也可补充注意力实现的吞吐量/峰值显存随序列长度变化的曲线。请保留硬件、batch size、序列长度和单位，方便准确配图注。
+Possible additions include:
 
-## ECE445（可选）
+1. **Pretraining loss curves.** Plot training and validation cross-entropy against optimizer steps or processed tokens. Identify the model and training stage, and include a legend for both curves. Original PNG/PDF charts, TensorBoard or W&B exports, and JSONL/CSV logs can all serve as source material.
+2. **Attention benchmarks.** Plot throughput or peak GPU memory against sequence length. Record the hardware, batch size, sequence length, and units so that comparisons can be interpreted accurately.
 
-当前软件截图是尚未连接的初始界面。如果以后方便，可再补一张实际采集时的界面，带四路响应曲线和一次分类结果。
+## Electronic nose
 
-## 研究与芯片进展
+The existing PC screenshot shows the application before a serial connection is established. A future screenshot could document an active acquisition session with the four sensor-response traces and a classification result.
 
-NMR 的三张实验补充图已放入 PDF 续页，网页仍可在补充图库展开。回波验证和 ECE482 全芯片集成继续按当前材料标注进度。
+## Research and chip-design progress
+
+The three additional NMR laboratory images are included in a supplementary PDF page and remain available in the expandable website gallery.
+
+Two-pulse echo validation and full ECE482 test-chip integration are documented as ongoing. Update the descriptions and waveforms when additional results have been verified.
